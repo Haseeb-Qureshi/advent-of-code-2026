@@ -10,5 +10,8 @@ def compute_dist(from, to)
     end
 end
 
-puts ('r' + INPUT).chars.each_cons(2).map { |a, b| p compute_dist(a, b) }.sum
+puts ('r' + INPUT).chars.each_cons(2).map { |a, b| compute_dist(a, b) }.sum
 
+# Part 2
+
+puts 6 * INPUT.length - 5
