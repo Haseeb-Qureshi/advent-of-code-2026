@@ -1,4 +1,3 @@
-
 INPUT = File.readlines('day01.txt').map(&:to_i)
 most_common_ids = INPUT.tally.sort_by(&:last).map(&:first)
 
