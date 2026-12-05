@@ -1,5 +1,5 @@
 PATTERN = 'roygbv'.chars.zip((0..5)).to_h
-INPUT = File.read('day02.txt').chomp
+INPUT = File.read('data02.txt').chomp
 # INPUT = 'obbvb'
 
 def compute_dist(from, to)
